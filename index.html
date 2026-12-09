@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dtudo Utilidades Links</title>
+<meta name="claude:search" content="Página de links na bio para uma loja de utilidades domésticas, no estilo Linktree. O visitante toca em botões grandes para ir ao site da loja, ao WhatsApp, à loja no Mercado Livre e na Shopee. Visual azul com uma prateleira ilustrada de potes, panelas e organizadores no topo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday shop, warm and friendly, made to be tapped on a phone
+   IDEA a store shelf: the page is a blue shop wall with a shelf of housewares, links are price-tag style buttons
+   PICTURE illustrated shelf with jars, pot, colander, organizer box and plant, in the brand blues
+   COLOUR royal blue #1747d1 ground, sky #8fb8ff support, sunny yellow #ffd23f accent; white cards
+   TYPE Fredoka 700 display + Nunito text
+   LAYOUT single centred column 480px: shelf scene, logo+name, links, store info, footer; same on phone */
+:root{color-scheme:light dark;--bg:light-dark(#1747d1,#0b1f5e);--bg2:light-dark(#2a5ce6,#132c7a);--card:light-dark(#ffffff,#16224a);--ink:light-dark(#0e1a3d,#eef3ff);--soft:light-dark(#4a5a80,#a9b8de);--sky:#8fb8ff;--sun:#ffd23f;--line:light-dark(#dfe7ff,#26366b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100svh}
+a{color:inherit}
+h1,h2{font-family:Fredoka,Nunito,system-ui,sans-serif;margin:0;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:480px;margin:0 auto;padding:0 16px 40px}
+.scene{position:relative;height:210px;margin:0 -16px;overflow:hidden;background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.id{display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:-46px;position:relative}
+.logo{width:92px;height:92px;border-radius:50%;background:#fff;border:4px solid var(--sun);display:grid;place-items:center;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.logo span{font-family:Fredoka,sans-serif;font-weight:700;font-size:30px;color:#1747d1;line-height:1}
+.id h1{color:#fff;font-size:clamp(28px,7vw,36px);line-height:1.05;margin-top:14px;text-wrap:balance}
+.id p{color:#dce7ff;margin:8px 0 0;max-width:34ch;font-weight:700}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.badges span{background:rgba(255,255,255,.14);color:#fff;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:800;white-space:nowrap}
+</style>
+<div class="wrap">
+  <div class="scene" aria-hidden="true"><svg id="shelf" viewBox="0 0 480 210" preserveAspectRatio="xMidYMax slice"></svg></div>
+  <header class="id">
+    <div class="logo"><span>Dt</span></div>
+    <h1>Dtudo Utilidades para o Lar</h1>
+    <p>Tudo para a sua casa, com preço baixo e envio rápido para todo o Brasil.</p>
+    <div class="badges"><span>Sorocaba, SP</span><span>Envio para todo o Brasil</span><span>Atendimento no WhatsApp</span></div>
+  </header>
+
+<style>
+.links{display:grid;gap:12px;margin-top:26px}
+.lk{display:grid;grid-template-columns:52px minmax(0,1fr) 24px;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:12px 16px 12px 12px;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s;min-height:76px}
+.lk:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(0,0,0,.2)}
+.lk:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+.lk:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center}
+.ic svg{width:28px;height:28px}
+.lk b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;line-height:1.2}
+.lk small{display:block;color:var(--soft);font-size:14px;line-height:1.3;margin-top:2px}
+.ar{color:var(--soft)}
+.lk.main{background:var(--sun);color:#0e1a3d}
+.lk.main small,.lk.main .ar{color:#4a4010}
+.tag{display:inline-block;background:#0e1a3d;color:var(--sun);font-size:12px;font-weight:800;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+</style>
+  <nav class="links" id="links" aria-label="Nossos canais"></nav>
+
+<style>
+.store{margin-top:26px;background:rgba(255,255,255,.1);border:1.5px dashed rgba(255,255,255,.35);border-radius:18px;padding:18px;color:#fff}
+.store h2{font-size:21px}
+.store p{margin:6px 0 12px;color:#dce7ff}
+.store a{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0e1a3d;text-decoration:none;font-weight:800;border-radius:12px;padding:11px 16px;min-height:44px}
+.store a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.share{display:flex;justify-content:center;margin-top:22px}
+.share button{font:800 15px Nunito,sans-serif;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);border-radius:99px;padding:10px 18px;min-height:44px;cursor:pointer}
+.share button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+footer{text-align:center;color:#bcd0ff;font-size:13px;margin-top:22px}
+</style>
+  <section class="store">
+    <h2>Visite nossa loja física</h2>
+    <p>Endereço, horários e retirada de pedidos: chame a gente no WhatsApp que passamos tudo.</p>
+    <a href="https://wa.me/5515988402041?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20loja%20f%C3%ADsica." target="_blank" rel="noopener">Pedir endereço e horários</a>
+  </section>
+  <div class="share"><button id="copy" type="button">Copiar link desta página</button></div>
+  <footer>© Dtudo Utilidades · WhatsApp (15) 98840-2041</footer>
+</div>
+
+<style>
+/* ===== movimento e acabamento ===== */
+:root{--e:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+@keyframes pop{from{opacity:0;transform:scale(.55) rotate(-10deg)}}
+@keyframes fade{from{opacity:0}}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes ring{from{transform:scale(1);opacity:.6}to{transform:scale(1.6);opacity:0}}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.3)}}
+@keyframes sway{50%{transform:rotate(4deg)}}
+@keyframes drift{50%{transform:translate(16px,8px)}}
+@keyframes shine{0%,55%{transform:translateX(-130%)}100%{transform:translateX(330%)}}
+body{background:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.7px) 0 0/22px 22px var(--bg)}
+.scene{box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.scene svg{animation:fade 1s var(--e) backwards}
+.sp{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+.leaf{transform-box:view-box;transform-origin:459px 142px;animation:sway 3.6s ease-in-out infinite}
+.drift{animation:drift 10s ease-in-out infinite}
+.logo{position:relative;animation:pop .9s var(--spring) .1s backwards,bob 4.5s 1.2s ease-in-out infinite}
+.logo::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:3px solid var(--sun);pointer-events:none;animation:ring 2.8s 1.4s ease-out infinite}
+.id h1{animation:up .7s var(--e) .25s backwards}
+.id p{animation:up .7s var(--e) .35s backwards}
+.badges span{animation:up .6s var(--e) backwards;transition:background .25s,transform .25s var(--spring)}
+.badges span:nth-child(1){animation-delay:.45s}.badges span:nth-child(2){animation-delay:.53s}.badges span:nth-child(3){animation-delay:.61s}
+.lk{animation:up .65s var(--e) backwards;animation-delay:calc(.6s + var(--i,0)*.09s);transition:transform .3s var(--spring),box-shadow .3s var(--e)}
+.ic,.ar{transition:transform .35s var(--spring)}
+.lk.main{position:relative;overflow:hidden}
+.lk.main::after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:translateX(-130%);animation:shine 4.5s 1.8s ease-in-out infinite;pointer-events:none}
+.tag{animation:bob 2.6s ease-in-out infinite}
+.store{animation:up .7s var(--e) 1.05s backwards;transition:background .3s,transform .3s var(--e)}
+.store a,.share button{transition:transform .3s var(--spring),background .25s,color .25s,border-color .25s}
+.share{animation:up .7s var(--e) 1.15s backwards}
+footer{animation:fade .8s var(--e) 1.3s backwards}
+@media (hover:hover){
+ .lk:hover{transform:translateY(-3px) scale(1.015);box-shadow:0 8px 0 rgba(0,0,0,.2)}
+ .lk:hover .ic{transform:rotate(-7deg) scale(1.1)}
+ .lk:hover .ar{transform:translateX(5px)}
+ .badges span:hover{background:rgba(255,255,255,.26);transform:translateY(-2px)}
+ .store:hover{background:rgba(255,255,255,.15)}
+ .store a:hover{transform:translateY(-2px);background:var(--sun)}
+ .share button:hover{background:#fff;color:#1747d1;border-color:#fff;transform:translateY(-2px)}
+}
+.lk:active{transform:translateY(2px) scale(.985);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+.store a:active,.share button:active{transform:scale(.96)}
+</style>
+<script>
+{
+const ic={
+ bag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+ chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 10h6M9 13h4"/></svg>',
+ cart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h11l2-8H6.2"/></svg>',
+ store:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6z"/><path d="M10 20v-5h4v5"/></svg>'
+};
+const arrow='<svg class="ar" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+const L=[
+ /* Catálogo (ainda não pronto). Quando estiver, descomente e coloque o link:
+ {t:'Catálogo',tag:'Novo',s:'Veja todos os produtos',u:'COLE_O_LINK_AQUI',i:'store',c:'#1747d1',f:'#fff',main:1},
+ */
+ {t:'WhatsApp',s:'Tire dúvidas e faça seu pedido',u:'https://wa.me/5515988402041?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio.',i:'chat',c:'#25d366',f:'#fff'},
+ {t:'Mercado Livre',s:'Compre com a segurança do Mercado Livre',u:'https://lista.mercadolivre.com.br/_CustId_1055020867',i:'cart',c:'#ffe600',f:'#2d3277'},
+ {t:'Shopee',s:'Cupons e frete grátis na Shopee',u:'https://shopee.com.br/dtudoutilidades',i:'bag',c:'#ee4d2d',f:'#fff'}
+];
+document.getElementById('links').innerHTML=L.map((l,n)=>`<a class="lk${l.main?' main':''}" style="--i:${n}" href="${l.u}" target="_blank" rel="noopener"><span class="ic" style="background:${l.c};color:${l.f}">${ic[l.i]}</span><span><b>${l.t}${l.tag?`<span class="tag">${l.tag}</span>`:''}</b><small>${l.s}</small></span>${arrow}</a>`).join('');
+
+/* shelf scene */
+const W=480,base=168;
+let s='';
+s+=`<circle class="drift" cx="400" cy="46" r="60" fill="#ffffff" opacity=".06"/><circle class="drift" style="animation-delay:-4s" cx="70" cy="30" r="40" fill="#ffffff" opacity=".05"/>`;
+/* wall tiles */
+for(let x=0;x<W;x+=40)s+=`<line x1="${x}" y1="0" x2="${x}" y2="${base}" stroke="#ffffff" stroke-opacity=".05"/>`;
+/* shelf plank */
+s+=`<rect x="0" y="${base}" width="${W}" height="12" fill="#f6c94a"/><rect x="0" y="${base+12}" width="${W}" height="6" fill="#c99a1f"/><rect x="0" y="${base}" width="${W}" height="2" fill="#fff3c4"/>`;
+const sh=(x,w)=>`<ellipse cx="${x}" cy="${base+1}" rx="${w}" ry="3" fill="#000" opacity=".18"/>`;
+/* jars */
+const jar=(x,h,fill,lid)=>sh(x+18,20)+`<rect x="${x}" y="${base-h}" width="36" height="${h}" rx="7" fill="#dff0ff" opacity=".92"/><rect x="${x+3}" y="${base-h*0.62}" width="30" height="${h*0.62-3}" rx="5" fill="${fill}"/><rect x="${x+5}" y="${base-h+6}" width="5" height="${h-14}" rx="2.5" fill="#fff" opacity=".7"/><rect x="${x-2}" y="${base-h-9}" width="40" height="11" rx="4" fill="${lid}"/>`;
+s+=jar(36,62,'#f2b84b','#ff6a3d')+jar(80,48,'#9a5b2e','#ff6a3d')+jar(124,74,'#f4efe2','#3dd17a');
+/* pot */
+s+=sh(222,44)+`<rect x="180" y="${base-58}" width="84" height="58" rx="10" fill="#e9eef8"/><rect x="180" y="${base-58}" width="20" height="58" rx="8" fill="#ffffff"/><rect x="242" y="${base-58}" width="22" height="58" rx="8" fill="#c3cde2"/><rect x="164" y="${base-48}" width="18" height="8" rx="4" fill="#2b2f3a"/><rect x="262" y="${base-48}" width="18" height="8" rx="4" fill="#2b2f3a"/><path d="M176 ${base-60} q46 -22 92 0z" fill="#c3cde2"/><rect x="214" y="${base-80}" width="16" height="8" rx="4" fill="#2b2f3a"/>`;
+/* organizer box */
+s+=sh(330,40)+`<rect x="292" y="${base-44}" width="76" height="44" rx="6" fill="#3dd17a"/><rect x="292" y="${base-44}" width="76" height="10" rx="5" fill="#7ff0ac"/><rect x="342" y="${base-34}" width="26" height="34" fill="#2aa85e" opacity=".6"/><rect x="316" y="${base-28}" width="28" height="12" rx="6" fill="#fff" opacity=".85"/>`;
+/* stacked bowls */
+s+=sh(408,30)+`<path d="M380 ${base-2} h56 q-4 -20 -28 -20 q-24 0 -28 20z" fill="#ff6a3d"/><path d="M384 ${base-24} h48 q-4 -18 -24 -18 q-20 0 -24 18z" fill="#ffd23f"/><path d="M389 ${base-44} h38 q-3 -14 -19 -14 q-16 0 -19 14z" fill="#8fb8ff"/>`;
+/* plant */
+s+=sh(458,16)+`<path d="M446 ${base} l4 -24 h18 l4 24z" fill="#f2f2f2"/><path class="leaf" d="M459 ${base-26} q-22 -14 -18 -40 q14 10 18 40z" fill="#3dd17a"/><path class="leaf" d="M459 ${base-26} q20 -18 12 -44 q-14 14 -12 44z" fill="#2aa85e"/><path class="leaf" d="M459 ${base-26} q2 -30 -4 -52 q14 18 4 52z" fill="#7ff0ac"/>`;
+/* sparkles */
+[[150,40],[300,70],[440,110],[20,100]].forEach(([x,y],k)=>s+=`<path class="sp" style="animation-delay:${k*.8}s" d="M${x} ${y-7} l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#ffd23f" opacity=".8"/>`);
+document.getElementById('shelf').innerHTML=s;
+
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);b.textContent='Link copiado!'}catch(e){b.textContent='Copie o endereço na barra do navegador'}setTimeout(()=>b.textContent='Copiar link desta página',2500)});
+}
+</script>
+</body>
+</html>
